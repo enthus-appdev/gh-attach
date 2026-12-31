@@ -33,7 +33,7 @@ jobs:
           cache: false # gh-attach has zero external deps — nothing to cache
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Run with golangci-lint's default linter set. No .golangci.yml,
           # no linter overrides — start clean and only add rules if and
